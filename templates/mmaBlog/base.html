@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}وبلاگ mma{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="" class="logo">وبلاگ<span>mma</span></a>
+            <ul class="nav-links">
+                <!-- <li><a class="signin">ثبت نام</a></li> -->
+                <!-- <li><a class="login">ورود</a></li> -->
+                <li><a href="{% url 'mmaBlog:blog-home'%}">خانه</a></li>
+                <li><a href="{% url 'mmaBlog:blog-about'%}">درباره ما</a></li>
+                <!-- <li><a href="#">بلاگ</a></li> -->
+                <li><a href="/admin">ورود ادمین</a></li>
+            </ul>
+        </div>
+    </nav>
+
+  
+    <main class="content">
+        <div class="container-content">
+            {% block content %}            
+            {% endblock %}
+        </div>
+    </main>
+
+ 
+    <footer>
+        <p>تمامی حقوق برای وبلاگ mma محفوظ است © ۱۴۰۳</p>
+    </footer>
+</body>
+
+</html>
